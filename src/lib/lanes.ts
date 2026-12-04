@@ -31,39 +31,40 @@ export const lanes: Lane[] = [
       {
         id: "pipeline",
         title: "The site-generation pipeline",
-        kicker: "case 01 · 210 sites",
+        kicker: "case 01 · 210 generated, then 45 bespoke",
         problem:
           "Thousands of small businesses have a website that is broken, invisible to search, or twelve years old. Nobody is going to tell them, and none of them are going to find me.",
         built:
-          "A crawler that scores their existing site across about thirty checks, a generative engine that designs each site from that business's own story, automated Cloudflare deploys, and an operations dashboard.",
-        ai: "Agents research each business and write its site. The model never touches the outgoing message: that path is deterministic, because a sentence a stranger reads has to be auditable before it is clever.",
-        result: "568 leads scouted, 210 sites built across 14 verticals, 177 live.",
+          "The first version was a crawler that scored their existing site across about thirty checks, a generative engine and automated Cloudflare deploys. I then rebuilt it as a bespoke system: a site is built only when a business asks for one, as a standalone site designed from that business's own story.",
+        ai: "A supervising agent hands each site to a build worker with a written brief. Agents that did not build it review it in two stages: a fast check before anyone sees the site, then a background review of clicks, layout, facts, copy, search terms and Safari.",
+        result:
+          "210 sites generated in the first version, across 14 verticals. Then rebuilt as a bespoke system: 45 sites built on request, each independently reviewed.",
         href: "/work/pipeline",
         hrefLabel: "Read the case study",
       },
       {
         id: "anti-convergence",
         title: "The anti-convergence eval",
-        kicker: "case 02 · no two alike",
+        kicker: "case 02 · first version · no two alike",
         problem:
           "Ask a model for two hundred bespoke designs and you get two hundred variations of the same one. Every site being unique is the entire product promise, so convergence is not a quality issue, it is a refund.",
         built:
-          "A fingerprint registry. Every design declares eight axes: layout archetype, hero pattern, type pairing, palette family, texture, imagery treatment, price-list presentation, micro-motion.",
-        ai: "The model proposes the design; the registry vetoes it. A new theme may share at most one axis with any single existing entry, and the build gate refuses a theme whose entry is missing or dishonest.",
+          "A fingerprint registry. Every design declared eight axes: layout archetype, hero pattern, type pairing, palette family, texture, imagery treatment, price-list presentation, micro-motion.",
+        ai: "The model proposed the design; the registry vetoed it. A new theme could share at most one axis with any single existing entry, and the build gate refused a theme whose entry was missing or dishonest.",
         result:
-          "210 shipped sites and the veto still has room. It also caught two CSS prefix collisions that were silently rendering one design with another's colors.",
+          "210 shipped sites and the veto still had room. It also caught two CSS prefix collisions that were silently rendering one design with another's colors.",
       },
       {
-        id: "overnight",
-        title: "The overnight autopilot",
-        kicker: "case 03 · 80+ built unattended",
+        id: "schedule",
+        title: "The scheduled scout and outreach",
+        kicker: "case 03 · 4 countries, 5 mailboxes",
         problem:
-          "Building a site is an evening. Building at fleet scale means the evenings have to happen without me.",
+          "A site built on request needs a request first. Finding the businesses and writing to them is daily work, and it has to happen without me.",
         built:
-          "A scheduled overnight workflow that picks the businesses, builds and deploys their sites, verifies each one live, writes the outcome back into 14 vertical pipelines and two boards, and leaves a machine-readable summary.",
-        ai: "A supervised multi-agent workflow doing the whole job unattended, inside a window that never races me, holding a lock so two runs cannot overlap.",
+          "Scheduled jobs. A nightly scout finds about 60 new businesses with no website, an email and a phone. A morning job sends the day's mail up to a daily cap, with one follow-up seven days later. A reply job reads the mailboxes six times a day and records each answer.",
+        ai: "Agents scout and research. The check that decides whether a business really has no site is deterministic, with no model in it, and a business whose site cannot be settled is not emailed.",
         result:
-          "80+ sites built with nobody watching, over 15 nightly runs; best night 9 of 9. It aborts on preflight rather than half-finishing, which is the behavior I actually wanted.",
+          "Outreach in 4 countries from 5 mailboxes. The first version also built unattended overnight: 80+ sites over 15 nightly runs, best night 9 of 9.",
       },
     ],
   },

@@ -85,7 +85,7 @@ export default function ResumePage() {
           </Section>
 
           {/* projects */}
-          <Section heading="Projects">
+          <Section heading="Side projects">
             <div className="space-y-4">
               {projects.map((p) => (
                 <div key={p.slug}>

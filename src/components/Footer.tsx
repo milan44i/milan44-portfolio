@@ -1,12 +1,11 @@
 import Link from "next/link";
 import { nav, site } from "@/lib/site";
 
-const social: { label: string; href: string; lang?: string }[] = [
+const social: { label: string; href: string }[] = [
   { label: "GitHub", href: site.links.github },
   { label: "LinkedIn", href: site.links.linkedin },
   { label: "Medium", href: site.links.medium },
   { label: "Email", href: site.links.email },
-  { label: "Sajtovi za restorane (SR)", href: "/projects", lang: "sr" },
 ];
 
 export function Footer() {
@@ -24,8 +23,7 @@ export function Footer() {
               {site.email}
             </a>
             <p className="mt-5 text-sm text-text-dim">
-              {site.availability} · AI builder &amp; frontend engineer, contract and fractional ·{" "}
-              {site.location} ({site.timezone}, EU and US East overlap)
+              {site.availability} · Frontend engineer · {site.location} ({site.timezone}, EU and US East overlap)
             </p>
           </div>
 
@@ -55,13 +53,12 @@ export function Footer() {
                   <li key={s.label}>
                     <a
                       href={s.href}
-                      lang={s.lang}
                       target={s.href.startsWith("http") ? "_blank" : undefined}
                       rel={s.href.startsWith("http") ? "noreferrer" : undefined}
                       className="hit text-sm text-text-dim transition-colors hover:text-text"
                     >
                       {s.label}{"\u00a0"}
-                      <span className="text-text-faint">{s.href.startsWith("/") ? "→" : "↗"}</span>
+                      <span className="text-text-faint">↗</span>
                     </a>
                   </li>
                 ))}

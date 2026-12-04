@@ -43,7 +43,7 @@ export const caseStudies: Record<string, CaseStudy> = {
     metrics: [
       { value: "0", label: "accounts, servers or sign-ups" },
       { value: "Solo", label: "design → ship → operate" },
-      { value: "Pro", label: "paid tier (€4.99, Lemon Squeezy)" },
+      { value: "Pro", label: "paid tier (€9.99, Lemon Squeezy)" },
       { value: "20", label: "curated game templates" },
     ],
     gallery: [
@@ -89,7 +89,7 @@ export const caseStudies: Record<string, CaseStudy> = {
         heading: "Key decisions",
         body: [
           "I built on Nuxt 4 for a single TypeScript codebase across rendering, routing and server endpoints, with Pinia for state. The core is local-first: Dexie over IndexedDB holds matches, players and snapshotted game data, so scoring never blocks on the network. BGG search runs through a small Nuxt server route that proxies and parses BoardGameGeek's XML API; the fields that matter are denormalized into the match, so a game's name and box art stay available offline once it's been added.",
-          "The whole thing runs on Vercel - Nuxt server routes for BGG search and license verification, with Vercel KV holding Pro license keys (there is no user database). Payments are a one-time €4.99 through Lemon Squeezy, which also handles EU VAT. Pro features sit behind a server-verified license check so the boundary holds even though the app is otherwise offline-capable. Victory Cards are rendered client-side with html-to-image into shareable 1080×1920 images people actually post.",
+          "The whole thing runs on Vercel - Nuxt server routes for BGG search and license verification, with Vercel KV holding Pro license keys (there is no user database). Payments are a one-time €9.99 through Lemon Squeezy, which also handles EU VAT. Pro features sit behind a server-verified license check so the boundary holds even though the app is otherwise offline-capable. Victory Cards are rendered client-side with html-to-image into shareable 1080×1920 images people actually post.",
         ],
       },
       {
@@ -99,7 +99,7 @@ export const caseStudies: Record<string, CaseStudy> = {
           "Local data: Dexie / IndexedDB as the source of truth for in-progress and historical games - no accounts, no server DB.",
           "Game search: BoardGameGeek XML API via a Nuxt server route (fast-xml-parser); results snapshotted locally on add.",
           "Backend: Vercel-hosted Nuxt server routes; Vercel KV stores Pro license keys.",
-          "Monetization: one-time €4.99 via Lemon Squeezy; license verified server-side and fenced behind that check.",
+          "Monetization: one-time €9.99 via Lemon Squeezy; license verified server-side and fenced behind that check.",
           "Victory Cards: generated client-side with html-to-image (1080×1920); Sentry for monitoring, Umami for analytics.",
         ],
       },

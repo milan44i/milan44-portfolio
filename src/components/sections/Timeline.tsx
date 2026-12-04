@@ -5,7 +5,7 @@ import { Reveal } from "@/components/Reveal";
 const rows = [
   {
     year: "2026",
-    title: "Independent AI builder",
+    title: "Side projects",
     detail: "The site-generation pipeline, GameScore, SiteScore",
   },
   {

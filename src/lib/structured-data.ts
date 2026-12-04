@@ -32,7 +32,7 @@ export const gameScoreLd = {
   author: personRef,
   offers: {
     "@type": "Offer",
-    price: "4.99",
+    price: "9.99",
     priceCurrency: "EUR",
     category: "Pro tier, one-time",
   },
@@ -47,7 +47,7 @@ export const pipelineLd = {
   url: `${site.url}/work/pipeline`,
   creator: personRef,
   description:
-    "A pipeline that crawls a business's existing website, scores it across about thirty checks, generates a bespoke replacement from that business's own story and deploys it. 210 sites built across 14 verticals, 177 live.",
+    "A pipeline in which a supervised fleet of coding agents builds small-business websites. The first version generated 210 sites across 14 verticals. The rebuilt system builds each site on request, and agents that did not build it review it: 45 so far.",
   keywords: [
     "AI automation",
     "web crawling",

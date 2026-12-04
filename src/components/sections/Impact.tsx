@@ -1,5 +1,6 @@
 import { Fragment } from "react";
 import { metricGroups } from "@/lib/content";
+import { liveClientCount } from "@/lib/clients";
 import { Reveal } from "@/components/Reveal";
 
 // ONE grid, not two side by side. Two independent grids let each half size its
@@ -22,7 +23,8 @@ const HEADER_POS = [
   "lg:col-start-3 lg:row-start-1 lg:col-span-2",
 ];
 
-export function Impact() {
+export async function Impact() {
+  const groups = metricGroups(await liveClientCount());
   return (
     <section aria-labelledby="proof-title" className="shell py-12">
       <h2 id="proof-title" className="sr-only">
@@ -32,7 +34,7 @@ export function Impact() {
           which pushes the longer ones to four lines. Full width keeps them at two
           without clamping anything away. */}
       <div className="grid grid-cols-1 gap-px overflow-hidden rounded-[var(--radius)] border border-line bg-line min-[360px]:grid-cols-2 lg:grid-cols-4">
-        {metricGroups.map((group, g) => (
+        {groups.map((group, g) => (
           <Fragment key={group.label}>
             <div className={`bg-bg-elev px-5 pt-4 pb-2 min-[360px]:col-span-2 ${HEADER_POS[g]}`}>
               <p className="eyebrow">{group.label}</p>

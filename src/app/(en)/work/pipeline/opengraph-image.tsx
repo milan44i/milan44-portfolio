@@ -8,7 +8,7 @@ export default function Image() {
   return ogCard({
     eyebrow: "case study",
     title: "The site-generation pipeline",
-    subtitle: "Scout, audit, generate, deploy, verify - a whole site per business, unattended",
-    facts: ["210 sites built", "14 verticals", "177 live", "80+ built overnight"],
+    subtitle: "A supervised fleet of coding agents builds each site, and independent agents review it",
+    facts: ["210 generated in the first version", "45 bespoke sites built on request", "each independently reviewed"],
   });
 }

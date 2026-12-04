@@ -1,6 +1,6 @@
 # milan44.dev
 
-Personal portfolio of **Milan Stanković** - AI builder & Frontend engineer (Vue · React · TypeScript · Claude Code workflows).
+Personal portfolio of **Milan Stanković** - Frontend engineer (Vue · React · TypeScript · Claude Code workflows).
 
 A bold, motion-led site built around one signature interaction: an **agentic WebGL particle field** that reacts to the cursor. Substance-first content, an "engineered observability" aesthetic, and a recurring statusline motif that nods to my [`claude-setup`](https://github.com/milan44i/claude-setup) context-monitor.
 
