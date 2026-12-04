@@ -9,7 +9,7 @@ export default function Image() {
   return ogCard({
     eyebrow: "resume",
     title: site.name,
-    subtitle: `${site.role} · ${site.location}`,
+    subtitle: `${site.role} · ${site.city}`,
     facts: ["4+ years of Vue and React", site.availability, "Claude Code workflows"],
   });
 }
