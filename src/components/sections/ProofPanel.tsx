@@ -1,6 +1,5 @@
 import { Reveal } from "@/components/Reveal";
 import { ScrollFade } from "@/components/ScrollFade";
-import { site } from "@/lib/site";
 
 // One real evening in the fleet. Every line is something that happened, not a
 // mock: the two spawns, the five-round gate, the annotated board, the 02:00
@@ -71,15 +70,6 @@ export function ProofPanel() {
             A supervising agent, many workers. Each gets a written brief and its own copy of the
             repo; only green work merges, and it brings me decisions rather than progress.
           </p>
-
-          <a
-            href={site.links.claudeSetup}
-            target="_blank"
-            rel="noreferrer"
-            className="link hit mono mt-4 inline-block text-[11px]"
-          >
-            The setup behind it, on GitHub ↗
-          </a>
         </div>
       </div>
     </Reveal>

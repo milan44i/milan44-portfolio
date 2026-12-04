@@ -69,17 +69,7 @@ export function Footer() {
 
         <div className="mono mt-16 flex flex-col gap-2 text-[11px] text-text-faint sm:flex-row sm:items-center sm:justify-between">
           <span>
-            © {site.name} - built with Next.js, React Three Fiber and a{" "}
-            {/* underlined: a link inside a text block must not rely on colour alone */}
-            <a
-              href={site.links.claudeSetup}
-              target="_blank"
-              rel="noreferrer"
-              className="hit text-text-dim underline underline-offset-2 hover:text-accent"
-            >
-              Claude Code workflow
-            </a>
-            .
+            © {site.name} - built with Next.js, React Three Fiber and a Claude Code workflow.
           </span>
           <span>{site.url.replace("https://", "")}</span>
         </div>

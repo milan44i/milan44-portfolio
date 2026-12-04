@@ -180,8 +180,7 @@ export const projects: Project[] = [
     kind: "džez orkestar",
     story: "Crvena zavesa i reflektori za jedini tradicionalni džez orkestar na Balkanu, na sceni od 2001: šest albuma, rajder i kontakt za nastupe.",
     accent: "#b21934",
-    // Switch to https://www.belgradedixielandorchestra.com once the domain is connected.
-    liveUrl: "https://belgrade-dixieland-2.pages.dev",
+    liveUrl: "https://www.belgradedixielandorchestra.com",
     image: dixieland,
     alt: "Sajt Belgrade Dixieland Orchestra: orkestar na sceni između crvenih zavesa i natpis u ramu od sijalica",
     altEn: "Belgrade Dixieland Orchestra website: the band on stage between red curtains and a marquee-lit title",
@@ -193,7 +192,7 @@ export const projects: Project[] = [
     kind: "restoran i vinoteka",
     story: "Police s vinom od poda do plafona, a ispod njih se ruča - sajt vodi od flaše ka stolu.",
     accent: "#c8a24a",
-    liveUrl: "https://brunello-wine-dine.restorani.pages.dev",
+    liveUrl: "https://brunello.rs",
     image: brunello,
     alt: "Sajt restorana Brunello - vinoteka sa policama do plafona i topao šank",
     altEn: "Brunello restaurant website - wine shop with floor-to-ceiling shelves and a warm bar",

@@ -20,13 +20,6 @@ const alsoShipped = [
     blurb:
       "An on-page SEO auditor on Cloudflare's edge: 25+ checks across 7 analyzers, PageSpeed Insights, shareable reports and an embeddable widget.",
   },
-  {
-    name: "claude-setup",
-    host: "github.com/milan44i",
-    href: "https://github.com/milan44i/claude-setup",
-    blurb:
-      "My Claude Code setup, published: the 18 skills I actually run, from Jira ticket to merged PR (implement, create PR, fix checks, fix comments, resolve conflicts) and from Google Maps listing to live demo (scout, build, pitch), with an installer that merges into an existing setup.",
-  },
 ];
 
 function CaseCard({ c }: { c: LaneCase }) {
@@ -92,8 +85,6 @@ export function Work() {
         ))}
       </div>
 
-      {/* Demoted, not deleted: GameScore is now a Lane B case, so this row carries
-          the two that would otherwise vanish from the site entirely. */}
       <Reveal>
         <div className="hairline mt-14 pt-8">
           <p className="eyebrow mb-5">Also shipped</p>
