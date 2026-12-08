@@ -142,7 +142,7 @@ export const aiEdge = {
   capabilities: [
     {
       title: "I run a fleet, not a chat",
-      body: "A supervising agent and many workers, each with a written brief and its own copy of the repo. About 180 task records since late August 2026, typically 4 to 8 workers alive at once.",
+      body: "A supervising agent and many workers, each with a written brief and its own copy of the repo. Typically 4 to 8 workers are alive at once.",
     },
     {
       title: "Skills are my unit of work",
