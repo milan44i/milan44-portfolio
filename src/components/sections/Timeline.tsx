@@ -6,7 +6,7 @@ const rows = [
   {
     year: "2026",
     title: "Personal projects",
-    detail: "The site-generation pipeline, GameScore, SiteScore",
+    detail: "The agent-run web studio, GameScore, SiteScore",
   },
   {
     year: "2025",

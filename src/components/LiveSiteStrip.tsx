@@ -39,7 +39,7 @@ export function LiveSiteStrip() {
                 </span>
               </p>
               <p className="mono mt-2 text-[10.5px] tracking-wide text-text-faint">
-                built by the pipeline, live now ↗
+                built by the studio, live now ↗
               </p>
             </div>
           </a>

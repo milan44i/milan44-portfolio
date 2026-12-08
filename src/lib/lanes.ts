@@ -30,41 +30,41 @@ export const lanes: Lane[] = [
     cases: [
       {
         id: "pipeline",
-        title: "The site-generation pipeline",
+        title: "A web studio run by AI agents",
         kicker: "case 01 · 45 bespoke sites",
         problem:
-          "Thousands of small businesses have a website that is broken, invisible to search, or twelve years old. Nobody is going to tell them, and none of them are going to find me.",
+          "Many small businesses have no website, or one that is broken, missing from Google or twelve years old. Most of them never go looking for someone to fix it.",
         built:
-          "The first version was a crawler that scored their existing site across about thirty checks, a generative engine and automated Cloudflare deploys. I then rebuilt it as a bespoke system: a site is built only when a business asks for one, as a standalone site designed from that business's own story.",
-        ai: "A supervising agent hands each site to a build worker with a written brief. Agents that did not build it review it in two stages: a fast check before anyone sees the site, then a background review of clicks, layout, facts, copy, search terms and Safari.",
+          "A web studio for small businesses that I run on my own time. A business asks for a site and gets one made only for it: researched from its public information, designed around its own story, built, checked and put online. I also run the business around it: pricing, sales, invoicing and legal.",
+        ai: "AI coding agents do the building and I supervise. One agent hands each site to a builder agent with a written brief. Other agents, which did not build the site, then check it twice: a quick check before anyone sees it, then a longer one covering every link, the layout on phones, the facts, the text and Safari.",
         result:
-          "45 bespoke sites built on request, each reviewed by agents that did not build it.",
+          "45 bespoke sites built on request so far, each checked by agents that did not build it. The studio went from an idea to live paying clients.",
         href: "/work/pipeline",
         hrefLabel: "Read the case study",
       },
       {
         id: "anti-convergence",
-        title: "The anti-convergence eval",
-        kicker: "case 02 · first version · no two alike",
+        title: "Keeping every design different",
+        kicker: "case 02 · no two sites alike",
         problem:
-          "Ask a model for two hundred bespoke designs and you get two hundred variations of the same one. Every site being unique is the entire product promise, so convergence is not a quality issue, it is a refund.",
+          "Ask an AI model for two hundred website designs and you get two hundred versions of the same one. The studio promises every business its own look, so look-alike sites would break that promise.",
         built:
-          "A fingerprint registry. Every design declared eight axes: layout archetype, hero pattern, type pairing, palette family, texture, imagery treatment, price-list presentation, micro-motion.",
-        ai: "The model proposed the design; the registry vetoed it. A new theme could share at most one axis with any single existing entry, and the build gate refused a theme whose entry was missing or dishonest.",
+          "A written record of every design. Each new site had to describe itself on eight points: page layout, opening section, fonts, colours, texture, photo style, price list and motion.",
+        ai: "The model proposed a design and an automatic check compared it with every earlier one. A design that matched an existing site on more than one of the eight points was rejected, and a site with a missing or false description could not be built.",
         result:
-          "210 shipped sites and the veto still had room. It also caught two CSS prefix collisions that were silently rendering one design with another's colors.",
+          "Every design that passed this check was different from all the others. The check also caught two bugs that were showing one site in another site's colours.",
       },
       {
         id: "schedule",
-        title: "The scheduled scout and outreach",
-        kicker: "case 03 · 8 countries, 9 mailboxes",
+        title: "Finding customers on a schedule",
+        kicker: "case 03 · 3,000+ businesses contacted",
         problem:
-          "A site built on request needs a request first. Finding the businesses and writing to them is daily work, and it has to happen without me.",
+          "A site built on request needs a request first. Finding businesses and writing to them is daily work, and it has to happen without me.",
         built:
-          "Scheduled jobs. Nightly scouts screen up to 800 businesses in 8 countries and keep the ones with no website, an email and a phone. A morning job sends the day's mail up to a daily cap, with one follow-up seven days later. A reply job reads the mailboxes six times a day and records each answer.",
-        ai: "Agents scout and research. The check that decides whether a business really has no site is deterministic, with no model in it, and a business whose site cannot be settled is not emailed.",
+          "Programs that run on a timer. Every night they look through up to 800 businesses in 8 countries and keep the ones with no website, a public email and a phone number. Each morning those businesses get one offer by email and one reminder a week later. Another program reads the replies six times a day and records each answer.",
+        ai: "AI agents do the searching and the research. The final check, whether a business really has no website, is ordinary code with no AI in it, and a business the check cannot settle gets no email.",
         result:
-          "Outreach in 8 countries from 9 mailboxes, warming up to 450 emails a day. The first version also built unattended overnight: 80+ sites over 15 nightly runs, best night 9 of 9.",
+          "More than 3,000 businesses contacted by December 2026 in Serbia, the UK, Ireland and the US. France, Australia, Canada and New Zealand were added that month. Nine mailboxes send the offers, each capped at 50 emails a day.",
       },
     ],
   },

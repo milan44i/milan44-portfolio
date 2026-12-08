@@ -20,7 +20,7 @@ export const viewport: Viewport = {
 
 const routes: { href: string; label: string }[] = [
   { href: "/#work", label: "What I build" },
-  { href: "/work/pipeline", label: "Case study: the pipeline" },
+  { href: "/work/pipeline", label: "Case study: the web studio" },
   { href: "/work/gamescore", label: "Case study: GameScore" },
   { href: "/work/lotusflare", label: "Case study: LotusFlare" },
   { href: "/resume", label: "Resume" },

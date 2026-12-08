@@ -8,9 +8,9 @@ export const metricGroups = (liveClients: number): MetricGroup[] => [
   {
     label: "AI & automation",
     metrics: [
-      { value: "45", label: "bespoke sites built on request", note: "each reviewed by agents that did not build it" },
+      { value: "45", label: "bespoke sites built on request", note: "each checked by AI agents that did not build it" },
       { value: String(liveClients), label: "live paying clients", note: "a web studio taken from idea to paying product" },
-      { value: "8", label: "countries the outreach reaches", note: "9 mailboxes · up to 800 businesses screened a night" },
+      { value: "3,000+", label: "businesses contacted with an offer", note: "found by a nightly search in 8 countries · by December 2026" },
       { value: "0", label: "sign-ups or servers needed to score a game", note: "GameScore · offline-first PWA · paid Pro" },
     ],
   },
@@ -150,7 +150,7 @@ export const aiEdge = {
     },
     {
       title: "Gates, not vibes",
-      body: "Engine changes pass independent review, tests, docs, lint, PR and CI before they land. On one change the review ran five fix rounds before the tests were allowed to start.",
+      body: "Changes to the code that runs the studio pass independent review, tests, docs, lint, PR and CI before they land. On one change the review ran five fix rounds before the tests were allowed to start.",
     },
     {
       title: "I review on a board, not in a chat",
@@ -158,7 +158,7 @@ export const aiEdge = {
     },
     {
       title: "Schedules do the routine",
-      body: "Scheduled jobs scout new businesses every night, send the morning's mail up to a daily cap and read the replies six times a day. The first version also built sites overnight: 80+ over 15 nightly runs.",
+      body: "Scheduled jobs find new businesses every night, send the morning's offers up to a daily cap and read the replies six times a day.",
     },
     {
       title: "I assume it is wrong, then check",

@@ -43,11 +43,11 @@ export const gameScoreLd = {
 export const pipelineLd = {
   "@context": "https://schema.org",
   "@type": "CreativeWork",
-  name: "AI site-generation pipeline",
+  name: "A web studio run by AI agents",
   url: `${site.url}/work/pipeline`,
   creator: personRef,
   description:
-    "A pipeline in which a supervised fleet of coding agents builds small-business websites. The system builds each site on request, and agents that did not build it review it: 45 so far.",
+    "A web studio in which AI coding agents build websites for small businesses. Each site is built on request, and agents that did not build it check it: 45 so far.",
   keywords: [
     "AI automation",
     "web crawling",

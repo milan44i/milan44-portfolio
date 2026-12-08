@@ -11,10 +11,10 @@ import { breadcrumbLd, pipelineLd } from "@/lib/structured-data";
 const study = caseById("pipeline")!;
 
 const summary =
-  "How I built a pipeline in which a supervised fleet of coding agents builds small-business websites: 45 bespoke sites built on request, each independently reviewed.";
+  "How I built a web studio in which AI coding agents build websites for small businesses and other agents check them: 45 bespoke sites built on request.";
 
 export const metadata: Metadata = pageMetadata({
-  title: "The site-generation pipeline - case study",
+  title: "A web studio run by AI agents - case study",
   description: summary,
   path: "/work/pipeline",
 });
@@ -27,10 +27,10 @@ const beats = [
 ];
 
 const metrics = (liveClients: number) => [
-  { value: "45", label: "bespoke sites built on request, each independently reviewed" },
+  { value: "45", label: "bespoke sites built on request, each checked by agents that did not build it" },
   { value: String(liveClients), label: "live paying clients" },
-  { value: "8", label: "countries reached, from 9 mailboxes" },
-  { value: "800", label: "businesses screened a night, at most" },
+  { value: "3,000+", label: "businesses contacted with an offer by December 2026" },
+  { value: "8", label: "countries the nightly search for new customers covers" },
 ];
 
 const stack = [
@@ -49,7 +49,7 @@ export default async function Page() {
   const crumbs = breadcrumbLd([
     { name: "Home", path: "/" },
     { name: "Work", path: "/#work" },
-    { name: "The site-generation pipeline", path: "/work/pipeline" },
+    { name: "A web studio run by AI agents", path: "/work/pipeline" },
   ]);
 
   return (
@@ -64,13 +64,14 @@ export default async function Page() {
         </Link>
 
         <header className="mt-8 max-w-3xl">
-          <p className="mono text-xs text-accent">AI &amp; automation · solo, agent-assisted</p>
+          <p className="mono text-xs text-accent">AI &amp; automation · built and run solo, with AI agents</p>
           <h1 className="font-display display-lg mt-4 font-bold tracking-tight text-balance">
-            The site-generation pipeline
+            A web studio run by AI agents
           </h1>
           <p className="mt-6 text-lg leading-relaxed text-text-dim">
-            A business asks for a site and gets one built for it: researched, designed from its own
-            story, built by a coding agent, reviewed by agents that did not build it, and deployed.
+            A business asks for a site and gets one made only for it: researched, designed around
+            its own story, built by an AI coding agent, checked by agents that did not build it, and
+            put online.
           </p>
         </header>
 
@@ -96,9 +97,8 @@ export default async function Page() {
           <h2 className="font-display display-md font-bold tracking-tight">What it produces</h2>
           <p className="mt-4 max-w-2xl text-text-dim">
             {liveProjectCount === 6 ? "Six" : liveProjectCount === 5 ? "Five" : liveProjectCount} sites
-            the pipeline built, still live. Every design is one-of-one: in the first version a
-            fingerprint registry refused a new theme that shared more than one of eight design axes
-            with anything already shipped.
+            the studio built, still live. Every design is one of a kind, made for that one
+            business.
           </p>
           <div className="mt-10">
             <LiveSiteStrip />
@@ -108,11 +108,12 @@ export default async function Page() {
         <section className="hairline mt-16 pt-12">
           <h2 className="font-display text-xl font-semibold tracking-tight">Measured on one of them</h2>
           <p className="mt-3 max-w-2xl leading-relaxed text-text-dim">
-            Lighthouse on <span className="text-text">restoran-pinot.pages.dev</span>, desktop:
-            accessibility <span className="text-text">95</span>, best practices{" "}
-            <span className="text-text">100</span>. Every generated site ships typed JSON-LD, a
-            sitemap, hreflang pairs, an <code className="mono text-[12px]">llms.txt</code> and
-            near-zero client JavaScript.
+            Google&apos;s Lighthouse test on{" "}
+            <span className="text-text">restoran-pinot.pages.dev</span>, desktop: accessibility{" "}
+            <span className="text-text">95</span> out of 100, best practices{" "}
+            <span className="text-text">100</span>. Every site also carries a description of the
+            business that Google and AI assistants can read, a sitemap, linked language versions and
+            almost no JavaScript.
           </p>
         </section>
 

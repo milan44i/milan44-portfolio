@@ -1,14 +1,14 @@
 import { ogCard, ogContentType, ogSize } from "@/lib/og";
 
-export const alt = "The site-generation pipeline - case study";
+export const alt = "A web studio run by AI agents - case study";
 export const size = ogSize;
 export const contentType = ogContentType;
 
 export default function Image() {
   return ogCard({
     eyebrow: "case study",
-    title: "The site-generation pipeline",
-    subtitle: "A supervised fleet of coding agents builds each site, and independent agents review it",
-    facts: ["45 bespoke sites built on request", "8 countries, 9 mailboxes"],
+    title: "A web studio run by AI agents",
+    subtitle: "AI coding agents build each site, and other agents check it",
+    facts: ["45 bespoke sites built on request", "3,000+ businesses contacted"],
   });
 }
