@@ -36,7 +36,7 @@ export const lanes: Lane[] = [
           "Many small businesses have no website, or one that is broken, missing from Google or twelve years old. Most of them never go looking for someone to fix it.",
         built:
           "A web studio for small businesses that I run on my own time. A business asks for a site and gets one made only for it: researched from its public information, designed around its own story, built, checked and put online. I also run the business around it: pricing, sales, invoicing and legal.",
-        ai: "AI coding agents do the building and I supervise. One agent hands each site to a builder agent with a written brief. Other agents, which did not build the site, then check it twice: a quick check before anyone sees it, then a longer one covering every link, the layout on phones, the facts, the text and Safari.",
+        ai: "AI coding agents do the building and I supervise. One agent hands each site to a builder agent with a written brief. Other agents, which did not build the site, then check it twice: a quick check before anyone sees it, then a longer one covering every link, the layout on phones, the facts, the text and how it looks in Safari.",
         result:
           "45 bespoke sites built on request so far, each checked by agents that did not build it. The studio went from an idea to live paying clients.",
         href: "/work/pipeline",
@@ -52,7 +52,7 @@ export const lanes: Lane[] = [
           "A written record of every design. Each new site had to describe itself on eight points: page layout, opening section, fonts, colours, texture, photo style, price list and motion.",
         ai: "The model proposed a design and an automatic check compared it with every earlier one. A design that matched an existing site on more than one of the eight points was rejected, and a site with a missing or false description could not be built.",
         result:
-          "Every design that passed this check was different from all the others. The check also caught two bugs that were showing one site in another site's colours.",
+          "No two sites built under this check match on more than one of the eight points. The check also caught two bugs that were showing one site in another site's colours.",
       },
       {
         id: "schedule",

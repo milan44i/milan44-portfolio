@@ -10,7 +10,7 @@ export const metricGroups = (liveClients: number): MetricGroup[] => [
     metrics: [
       { value: "45", label: "bespoke sites built on request", note: "each checked by AI agents that did not build it" },
       { value: String(liveClients), label: "live paying clients", note: "a web studio taken from idea to paying product" },
-      { value: "3,000+", label: "businesses contacted with an offer", note: "found by a nightly search in 8 countries · by December 2026" },
+      { value: "3,000+", label: "businesses contacted with an offer", note: "in Serbia, the UK, Ireland and the US · by December 2026" },
       { value: "0", label: "sign-ups or servers needed to score a game", note: "GameScore · offline-first PWA · paid Pro" },
     ],
   },
@@ -43,7 +43,7 @@ export const projects: Project[] = [
     name: "Potpis Studio",
     kind: "potpisstudio.com · Founder · Jul 2026 - Present",
     blurb:
-      "A web studio for small businesses that I took from idea to live paying clients, owning every part: product, engineering, design, pricing, sales, marketing, billing and legal. Scheduled jobs screen up to 800 businesses a night in 8 countries and email the qualified ones from 9 mailboxes. Agents do the building: a supervising agent hands each site to a build worker with a written brief, and agents that did not build it review it before anyone sees it. 45 bespoke sites so far.",
+      "A web studio for small businesses that I took from idea to live paying clients, owning every part: product, engineering, design, pricing, sales, marketing, billing and legal. Scheduled jobs screen up to 800 businesses a night in 8 countries and email the qualified ones from 9 mailboxes. More than 3,000 businesses have been contacted so far. Agents do the building: a supervising agent hands each site to a build worker with a written brief, and agents that did not build it review it before anyone sees it. 45 bespoke sites so far.",
     stack: ["Astro", "Node", "TypeScript", "Cloudflare Pages / Workers / D1 / R2", "Playwright", "Claude Code agents"],
     year: "2026",
   },
