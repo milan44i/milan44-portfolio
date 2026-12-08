@@ -16,7 +16,7 @@ const body = (liveClients: number) => `# ${site.url.replace("https://", "")} - $
 - Location: ${site.location} (remote; EU and US East time zones)
 - [Email](mailto:${site.email}): ${site.email}
 - [Portfolio](${site.url}): ${site.url}
-- [GitHub](${site.links.github}): open-source work, including the AI workflow toolkit
+- [GitHub](${site.links.github}): public code, including GameScore and this portfolio
 - [LinkedIn](${site.links.linkedin}): full professional history
 
 ## What Milan builds
