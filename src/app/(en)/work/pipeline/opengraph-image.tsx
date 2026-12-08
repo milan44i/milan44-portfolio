@@ -9,6 +9,6 @@ export default function Image() {
     eyebrow: "case study",
     title: "The site-generation pipeline",
     subtitle: "A supervised fleet of coding agents builds each site, and independent agents review it",
-    facts: ["210 generated in the first version", "45 bespoke sites built on request"],
+    facts: ["45 bespoke sites built on request", "8 countries, 9 mailboxes"],
   });
 }

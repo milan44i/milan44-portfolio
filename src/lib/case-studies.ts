@@ -44,7 +44,7 @@ export const caseStudies: Record<string, CaseStudy> = {
       { value: "0", label: "accounts, servers or sign-ups" },
       { value: "Solo", label: "design → ship → operate" },
       { value: "Pro", label: "paid tier (€9.99, Lemon Squeezy)" },
-      { value: "20", label: "curated game templates" },
+      { value: "~100", label: "game templates" },
     ],
     gallery: [
       {
@@ -106,7 +106,7 @@ export const caseStudies: Record<string, CaseStudy> = {
       {
         heading: "Where the AI workflow earned its keep",
         body: [
-          "GameScore is the clearest proof of the workflow I write about: a single engineer carrying design, frontend, edge backend, data modelling and ops. Claude Code, driven by the Claude Code setup I publish in claude-setup, is what made that scope tractable solo - planning loops for features, AI-assisted refactors with guardrails, and a typed memory system so the model kept the thread across long sessions.",
+          "GameScore is the clearest proof of the workflow I write about: a single engineer carrying design, frontend, edge backend, data modelling and ops. Claude Code, driven by my own Claude Code setup, is what made that scope tractable solo - planning loops for features, AI-assisted refactors with guardrails, and a typed memory system so the model kept the thread across long sessions.",
         ],
       },
       {
@@ -157,7 +157,7 @@ export const caseStudies: Record<string, CaseStudy> = {
           "Established codebase standards and reorganized imports across 500+ files for long-term maintainability.",
           "Led the Dataflows migration across frontend and Scala backend: five draw.io SVGs became interactive Vue Flow diagrams as backend-owned content, behind a per-operator flag with a contract test and an ADR. Legacy path deleted.",
           "Upgraded the toolchain to Vite 8 and Vitest 4, and added an oxlint + ESLint pipeline that cut lint CI time.",
-          "Architected the team's AI engineering stack: cross-IDE agent rules, a CLAUDE.md context system and custom skills.",
+          "Architected the team's AI engineering stack: a canonical AGENTS.md as the single source of truth, CLAUDE.md context docs with ADRs, and custom skills.",
         ],
       },
       {

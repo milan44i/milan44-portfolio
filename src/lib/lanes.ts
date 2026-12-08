@@ -31,14 +31,14 @@ export const lanes: Lane[] = [
       {
         id: "pipeline",
         title: "The site-generation pipeline",
-        kicker: "case 01 · 210 generated, then 45 bespoke",
+        kicker: "case 01 · 45 bespoke sites",
         problem:
           "Thousands of small businesses have a website that is broken, invisible to search, or twelve years old. Nobody is going to tell them, and none of them are going to find me.",
         built:
           "The first version was a crawler that scored their existing site across about thirty checks, a generative engine and automated Cloudflare deploys. I then rebuilt it as a bespoke system: a site is built only when a business asks for one, as a standalone site designed from that business's own story.",
         ai: "A supervising agent hands each site to a build worker with a written brief. Agents that did not build it review it in two stages: a fast check before anyone sees the site, then a background review of clicks, layout, facts, copy, search terms and Safari.",
         result:
-          "210 sites generated in the first version, across 14 verticals. Then rebuilt as a bespoke system: 45 sites built on request, each independently reviewed.",
+          "45 bespoke sites built on request, each reviewed by agents that did not build it.",
         href: "/work/pipeline",
         hrefLabel: "Read the case study",
       },
@@ -57,14 +57,14 @@ export const lanes: Lane[] = [
       {
         id: "schedule",
         title: "The scheduled scout and outreach",
-        kicker: "case 03 · 4 countries, 5 mailboxes",
+        kicker: "case 03 · 8 countries, 9 mailboxes",
         problem:
           "A site built on request needs a request first. Finding the businesses and writing to them is daily work, and it has to happen without me.",
         built:
-          "Scheduled jobs. A nightly scout finds about 60 new businesses with no website, an email and a phone. A morning job sends the day's mail up to a daily cap, with one follow-up seven days later. A reply job reads the mailboxes six times a day and records each answer.",
+          "Scheduled jobs. Nightly scouts screen up to 800 businesses in 8 countries and keep the ones with no website, an email and a phone. A morning job sends the day's mail up to a daily cap, with one follow-up seven days later. A reply job reads the mailboxes six times a day and records each answer.",
         ai: "Agents scout and research. The check that decides whether a business really has no site is deterministic, with no model in it, and a business whose site cannot be settled is not emailed.",
         result:
-          "Outreach in 4 countries from 5 mailboxes. The first version also built unattended overnight: 80+ sites over 15 nightly runs, best night 9 of 9.",
+          "Outreach in 8 countries from 9 mailboxes, warming up to 450 emails a day. The first version also built unattended overnight: 80+ sites over 15 nightly runs, best night 9 of 9.",
       },
     ],
   },
@@ -81,7 +81,7 @@ export const lanes: Lane[] = [
           "Business analysts at carrier-grade telecom operators need to configure data pipelines, reporting and real-time event processing without touching code, and the portal took 1.2 minutes to load.",
         built:
           "I own the Data Hub frontend on the DNO Cloud Portal: data-dense configuration UIs, a step-based editor flow, and a multi-file S3 upload with per-file progress and DLQ recovery.",
-        ai: "The AI work here is the workflow, not the product: I architected the team's AI engineering stack - cross-IDE agent rules, a context system, custom skills - and the team develops with it.",
+        ai: "The AI work here is the workflow, not the product: I architected the team's AI engineering stack - a canonical AGENTS.md as the single source of truth, CLAUDE.md context docs with ADRs, and custom skills - and the team develops with it.",
         result:
           "Load time down 80% to 14 seconds. A 2,000-line editor refactored to 45% less complexity with zero regressions. Led the Vue 3 + Pinia migration; composables adopted team-wide.",
         href: "/work/lotusflare",
@@ -94,7 +94,7 @@ export const lanes: Lane[] = [
         problem:
           "Board-game scoring is paper, phones die, and nobody keeps a group's history.",
         built:
-          "An offline-first PWA that needs no account and no server: flexible scoring, 20 curated templates, shareable Victory Cards, play-group stats, and a paid Pro tier with licensing.",
+          "An offline-first PWA that needs no account and no server: flexible scoring, about 100 game templates, shareable Victory Cards, play-group stats, and a paid Pro tier with licensing.",
         ai: "Designed, built and shipped solo with Claude Code as the force multiplier, including the payments and licensing path.",
         result: "Live at gamescore.cards, with a paid Pro tier. Design to deployment, one person.",
         href: "/work/gamescore",

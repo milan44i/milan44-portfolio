@@ -27,7 +27,7 @@ const body = (liveClients: number) => `# ${site.url.replace("https://", "")} - $
 
 ## Pages
 - [Overview](${site.url}/): both identities, with the numbers
-- [The site-generation pipeline](${site.url}/work/pipeline): 210 sites generated in the first version, then a bespoke system built and reviewed by agents
+- [The site-generation pipeline](${site.url}/work/pipeline): a bespoke system in which agents build each site on request and independent agents review it, 45 so far
 - [LotusFlare case study](${site.url}/work/lotusflare): carrier-grade telecom frontend
 - [GameScore case study](${site.url}/work/gamescore): solo-shipped PWA with a paid tier
 - [Resume](${site.url}/resume): experience, projects, skills, education and the PDF CV

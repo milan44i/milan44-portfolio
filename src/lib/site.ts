@@ -3,7 +3,7 @@
 export const site = {
   name: "Milan Stanković",
   handle: "milan44",
-  role: "Frontend engineer building multi-agent workflows",
+  role: "AI builder & product engineer",
   tagline: "Agent workflows · generative pipelines · Vue · React · TypeScript",
   location: "Belgrade, Serbia",
   city: "Belgrade",
@@ -12,7 +12,7 @@ export const site = {
   email: "mln6stankovic@gmail.com",
   url: "https://milan44.dev",
   description:
-    "Frontend engineer at LotusFlare in Belgrade, with 4+ years across Vue, React and TypeScript. On my own time I run a supervised fleet of coding agents that builds bespoke websites: 210 generated in the first version, then 45 built on request, each independently reviewed.",
+    "AI builder and product engineer in Belgrade with 4+ years across Vue, React and TypeScript, now a frontend engineer at LotusFlare. On my own time I build products from zero to one and run a supervised fleet of coding agents that builds bespoke websites: 45 built on request, each independently reviewed.",
   links: {
     github: "https://github.com/milan44i",
     linkedin: "https://www.linkedin.com/in/milan44/",

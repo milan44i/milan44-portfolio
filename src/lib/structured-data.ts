@@ -28,7 +28,7 @@ export const gameScoreLd = {
   applicationCategory: "GameApplication",
   operatingSystem: "Web (PWA)",
   description:
-    "An offline-first PWA for tracking board-game scores with no account and no server: 20 curated templates, shareable Victory Cards and a paid Pro tier.",
+    "An offline-first PWA for tracking board-game scores with no account and no server: about 100 game templates, shareable Victory Cards and a paid Pro tier.",
   author: personRef,
   offers: {
     "@type": "Offer",
@@ -47,7 +47,7 @@ export const pipelineLd = {
   url: `${site.url}/work/pipeline`,
   creator: personRef,
   description:
-    "A pipeline in which a supervised fleet of coding agents builds small-business websites. The first version generated 210 sites across 14 verticals. The rebuilt system builds each site on request, and agents that did not build it review it: 45 so far.",
+    "A pipeline in which a supervised fleet of coding agents builds small-business websites. The system builds each site on request, and agents that did not build it review it: 45 so far.",
   keywords: [
     "AI automation",
     "web crawling",

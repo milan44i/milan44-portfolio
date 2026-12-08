@@ -106,10 +106,9 @@ export function Hero() {
           className="rise mt-8 max-w-xl text-base leading-relaxed text-text-dim sm:text-lg"
           style={rise(ledeDelay)}
         >
-          Frontend engineer with 4+ years of production Vue and React, now at{" "}
+          AI builder and product engineer with 4+ years of production Vue and React, now at{" "}
           <span className="text-text">LotusFlare</span> on carrier-grade telecom tooling. On my own
           time I run a supervised fleet of coding agents that builds bespoke websites:{" "}
-          <span className="text-text">210</span> generated in the first version, then{" "}
           <span className="text-text">45</span> built on request, each independently reviewed.
         </p>
 
