@@ -31,14 +31,14 @@ export const lanes: Lane[] = [
       {
         id: "pipeline",
         title: "A web studio run by AI agents",
-        kicker: "case 01 · 45 bespoke sites",
+        kicker: "case 01 · 46 bespoke sites",
         problem:
           "Many small businesses have no website, or one that is broken, missing from Google or twelve years old. Most of them never go looking for someone to fix it.",
         built:
           "A web studio for small businesses that I run on my own time. A business asks for a site and gets one made only for it: researched from its public information, designed around its own story, built, checked and put online. I also run the business around it: pricing, sales, invoicing and legal.",
         ai: "AI coding agents do the building and I supervise. One agent hands each site to a builder agent with a written brief. Other agents, which did not build the site, then check it twice: a quick check before anyone sees it, then a longer one covering every link, the layout on phones, the facts, the text and how it looks in Safari.",
         result:
-          "45 bespoke sites built on request so far, each checked by agents that did not build it. The studio went from an idea to live paying clients.",
+          "46 bespoke sites built on request so far, each checked by agents that did not build it. The studio went from an idea to live paying clients.",
         href: "/work/pipeline",
         hrefLabel: "Read the case study",
       },

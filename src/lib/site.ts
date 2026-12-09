@@ -12,7 +12,7 @@ export const site = {
   email: "mln6stankovic@gmail.com",
   url: "https://milan44.dev",
   description:
-    "AI builder and product engineer in Belgrade with 4+ years across Vue, React and TypeScript, now a frontend engineer at LotusFlare. On my own time I build products from zero to one and run a supervised fleet of coding agents that builds bespoke websites: 45 built on request, each independently reviewed.",
+    "AI builder and product engineer in Belgrade with 4+ years across Vue, React and TypeScript, now a frontend engineer at LotusFlare. On my own time I build products from zero to one and run a supervised fleet of coding agents that builds bespoke websites: 46 built on request, each independently reviewed.",
   links: {
     github: "https://github.com/milan44i",
     linkedin: "https://www.linkedin.com/in/milan44/",

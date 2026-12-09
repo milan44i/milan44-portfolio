@@ -11,6 +11,6 @@ export default function Image() {
     eyebrow: site.city,
     title: site.name,
     subtitle: site.role,
-    facts: ["4+ years of Vue and React", "45 bespoke sites built by agents"],
+    facts: ["4+ years of Vue and React", "46 bespoke sites built by agents"],
   });
 }

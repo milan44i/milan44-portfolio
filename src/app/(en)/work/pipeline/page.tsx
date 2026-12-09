@@ -11,7 +11,7 @@ import { breadcrumbLd, pipelineLd } from "@/lib/structured-data";
 const study = caseById("pipeline")!;
 
 const summary =
-  "How I built a web studio in which AI coding agents build websites for small businesses and other agents check them: 45 bespoke sites built on request.";
+  "How I built a web studio in which AI coding agents build websites for small businesses and other agents check them: 46 bespoke sites built on request.";
 
 export const metadata: Metadata = pageMetadata({
   title: "A web studio run by AI agents - case study",
@@ -27,7 +27,7 @@ const beats = [
 ];
 
 const metrics = (liveClients: number) => [
-  { value: "45", label: "bespoke sites built on request, each checked by agents that did not build it" },
+  { value: "46", label: "bespoke sites built on request, each checked by agents that did not build it" },
   { value: String(liveClients), label: "live paying clients" },
   { value: "3,000+", label: "businesses contacted with an offer by December 2026" },
   { value: "8", label: "countries the nightly search for new customers covers" },

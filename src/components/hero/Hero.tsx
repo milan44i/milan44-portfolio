@@ -109,7 +109,7 @@ export function Hero() {
           AI builder and product engineer with 4+ years of production Vue and React, now at{" "}
           <span className="text-text">LotusFlare</span> on carrier-grade telecom tooling. On my own
           time I run a supervised fleet of coding agents that builds bespoke websites:{" "}
-          <span className="text-text">45</span> built on request, each independently reviewed.
+          <span className="text-text">46</span> built on request, each independently reviewed.
         </p>
 
         <div className="rise mt-10 flex flex-wrap items-center gap-3" style={rise(ctaDelay)}>

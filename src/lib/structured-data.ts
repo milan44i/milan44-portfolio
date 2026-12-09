@@ -47,7 +47,7 @@ export const pipelineLd = {
   url: `${site.url}/work/pipeline`,
   creator: personRef,
   description:
-    "A web studio in which AI coding agents build websites for small businesses. Each site is built on request, and agents that did not build it check it: 45 so far.",
+    "A web studio in which AI coding agents build websites for small businesses. Each site is built on request, and agents that did not build it check it: 46 so far.",
   keywords: [
     "AI automation",
     "web crawling",

@@ -9,6 +9,6 @@ export default function Image() {
     eyebrow: "case study",
     title: "A web studio run by AI agents",
     subtitle: "AI coding agents build each site, and other agents check it",
-    facts: ["45 bespoke sites built on request", "3,000+ businesses contacted"],
+    facts: ["46 bespoke sites built on request", "3,000+ businesses contacted"],
   });
 }
