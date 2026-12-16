@@ -1,5 +1,4 @@
 import type { StaticImageData } from "next/image";
-import pinot from "@/images/projects/pinot.png";
 import neos from "@/images/projects/neos.png";
 import thyme from "@/images/projects/thyme.png";
 import hans from "@/images/projects/hans.png";
@@ -113,18 +112,6 @@ export type Project = {
 };
 
 export const projects: Project[] = [
-  {
-    slug: "pinot",
-    name: "Pinot",
-    place: "Novi Beograd",
-    kind: "vinski bistro",
-    story: "Trag vinske čaše iz logoa postao je motiv celog sajta - serifna elegancija za kartu koja se menja sa sezonom.",
-    accent: "#8f2a3c",
-    liveUrl: "https://restoran-pinot.pages.dev",
-    image: pinot,
-    alt: "Sajt restorana Pinot - krem pozadina, serifni logotip i prsten od vina",
-    altEn: "Pinot restaurant website - cream background, serif logotype and a wine ring",
-  },
   {
     slug: "neos",
     name: "Neos Beauty",

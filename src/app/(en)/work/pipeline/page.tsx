@@ -106,18 +106,6 @@ export default async function Page() {
         </section>
 
         <section className="hairline mt-16 pt-12">
-          <h2 className="font-display text-xl font-semibold tracking-tight">Measured on one of them</h2>
-          <p className="mt-3 max-w-2xl leading-relaxed text-text-dim">
-            Google&apos;s Lighthouse test on{" "}
-            <span className="text-text">restoran-pinot.pages.dev</span>, desktop: accessibility{" "}
-            <span className="text-text">95</span> out of 100, best practices{" "}
-            <span className="text-text">100</span>. Every site also carries a description of the
-            business that Google and AI assistants can read, a sitemap, linked language versions and
-            almost no JavaScript.
-          </p>
-        </section>
-
-        <section className="hairline mt-16 pt-12">
           <h2 className="font-display text-xl font-semibold tracking-tight">Stack</h2>
           <ul className="mt-4 flex flex-wrap gap-2">
             {stack.map((s) => (
