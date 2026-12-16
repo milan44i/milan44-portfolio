@@ -1,6 +1,8 @@
 import { ogCard, ogContentType, ogSize } from "@/lib/og";
 import { caseStudies } from "@/lib/case-studies";
 
+export const dynamic = "force-static";
+
 const study = caseStudies.lotusflare;
 
 export const alt = `${study.title} - case study`;

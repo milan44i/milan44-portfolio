@@ -1,6 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import { Analytics } from "@vercel/analytics/next";
-import { SpeedInsights } from "@vercel/speed-insights/next";
 import "../globals.css";
 import { site } from "@/lib/site";
 import { personId } from "@/lib/structured-data";
@@ -120,8 +118,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {children}
         <Footer />
         <Statusline />
-        <Analytics />
-        <SpeedInsights />
       </body>
     </html>
   );

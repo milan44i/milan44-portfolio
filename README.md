@@ -11,7 +11,6 @@ A bold, motion-led site built around one signature interaction: an **agentic Web
 - **React Three Fiber** + **three.js** - the agentic particle hero (lazy-loaded, GPU points)
 - **CSS entrance animations** - hero choreography and scroll reveals (`.rise`, `.reveal`), gated on `prefers-reduced-motion`
 - **Lenis** - smooth scroll
-- **Vercel Analytics + Speed Insights**
 - Fonts: Bricolage Grotesque (display) · Hanken Grotesk (body) · JetBrains Mono (labels)
 
 ## Design principles
@@ -25,7 +24,7 @@ A bold, motion-led site built around one signature interaction: an **agentic Web
 ```
 src/
   app/
-    layout.tsx              # fonts, metadata, JSON-LD Person, analytics
+    layout.tsx              # fonts, metadata, JSON-LD Person
     page.tsx                # landing
     resume/                 # print-to-PDF résumé
     work/gamescore/         # deep case study (flagship)
@@ -56,7 +55,7 @@ npm test         # Playwright against the production build: metadata, headers, 3
 
 ## Deploy
 
-Built for **Vercel** (zero-config for Next App Router). Point the `milan44.dev` domain at the deployment.
+Static export on **Cloudflare Pages** (project `milan44-portfolio`, custom domains `milan44.dev` and `www.milan44.dev`). Deploy with `npm run deploy`.
 
 ---
 

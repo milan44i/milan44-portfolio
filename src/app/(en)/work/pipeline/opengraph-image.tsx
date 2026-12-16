@@ -1,5 +1,7 @@
 import { ogCard, ogContentType, ogSize } from "@/lib/og";
 
+export const dynamic = "force-static";
+
 export const alt = "A web studio run by AI agents - case study";
 export const size = ogSize;
 export const contentType = ogContentType;

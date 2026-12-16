@@ -6,11 +6,11 @@ This version has breaking changes - APIs, conventions, and file structure may al
 
 ## Gotchas that the code does not explain
 
-- Every page is static, so the CSP in `next.config.ts` uses `'unsafe-inline'`; a nonce would force dynamic rendering. Preview-only allowances (Vercel Toolbar) are keyed on `VERCEL_ENV === "preview"` and never reach production.
+- The site is a static export (`output: "export"`) on Cloudflare Pages: security headers and redirects live in `public/_headers` and `public/_redirects`, not `next.config.ts`. The CSP uses `'unsafe-inline'` because a nonce would need a server. Every metadata route (`robots.ts`, `sitemap.ts`, `opengraph-image.tsx`) needs `export const dynamic = "force-static"` or the export fails.
 - OG images (`src/lib/og.tsx`) render with satori: it needs `.woff` (not woff2) and keeps one face per family name, so the latin-ext subset is registered as a second family ("Bricolage Grotesque Ext") for the "ć" in Stanković.
 - A child route's `openGraph`/`twitter` replaces the parent's wholesale; build route metadata through `pageMetadata()` in `src/lib/seo.ts` so the canonical, OG URL and Twitter card stay complete.
 - Entrance motion is CSS only (`.rise`, `.reveal` in `globals.css`) and gated on `prefers-reduced-motion: no-preference` and `scripting: enabled`; the markup must stay complete in the server HTML so JS-off and reduced-motion users see everything.
-- `npm test` runs Playwright against the production build (`npm run build` first). Deployment-protected Vercel previews need the `_vercel_jwt` cookie, and Lighthouse honours it only on the first run per Chrome instance.
+- `npm test` runs Playwright against `out/` through `wrangler pages dev`, so `_headers` and `_redirects` are exercised (`npm run build` first). `npm run deploy` builds and publishes to the `milan44-portfolio` Pages project.
 
 ## Maintaining this file
 

@@ -9,7 +9,7 @@ export default defineConfig({
   reporter: "list",
   use: { baseURL: `http://localhost:${port}` },
   webServer: {
-    command: `npx next start -p ${port}`,
+    command: `npx wrangler pages dev out --port ${port}`,
     url: `http://localhost:${port}`,
     reuseExistingServer: true,
     timeout: 60_000,

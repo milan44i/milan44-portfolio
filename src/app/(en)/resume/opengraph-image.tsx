@@ -1,6 +1,8 @@
 import { ogCard, ogContentType, ogSize } from "@/lib/og";
 import { site } from "@/lib/site";
 
+export const dynamic = "force-static";
+
 export const alt = `Resume - ${site.name}`;
 export const size = ogSize;
 export const contentType = ogContentType;

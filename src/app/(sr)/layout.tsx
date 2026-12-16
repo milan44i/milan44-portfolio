@@ -1,6 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import { Analytics } from "@vercel/analytics/next";
-import { SpeedInsights } from "@vercel/speed-insights/next";
 import "../globals.css";
 import { site } from "@/lib/site";
 import { fontClassNames } from "@/lib/fonts";
@@ -31,8 +29,6 @@ export default function SrLayout({ children }: { children: React.ReactNode }) {
           Preskoči na sadržaj
         </a>
         {children}
-        <Analytics />
-        <SpeedInsights />
       </body>
     </html>
   );
